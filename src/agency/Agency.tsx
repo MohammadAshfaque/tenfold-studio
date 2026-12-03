@@ -16,10 +16,10 @@ export function Agency() {
   const D = intro ? 1.45 : 0.15
 
   return (
-    <div className="t-tenfold min-h-screen bg-canvas font-sans text-ink">
+    <div className="t-krafthouse min-h-screen bg-canvas font-sans text-ink">
       {intro && <Intro />}
       <NicheNav
-        id="tenfold"
+        id="krafthouse"
         logo={<Logo />}
         links={[{ id: 'work', label: 'Work' }, { id: 'about', label: 'About' }, { id: 'process', label: 'How we work' }, { id: 'services', label: 'Services' }, { id: 'pricing', label: 'Pricing' }]}
         cta={<Button size="sm" arrow onClick={() => scrollToId('contact')}>Contact us</Button>}
@@ -40,7 +40,7 @@ export function Agency() {
         logo={<Logo />}
         blurb="A small studio that designs and builds conversion-first websites for local service businesses."
         cols={{ Studio: ['Work', 'About', 'Process', 'Careers'], Niches: ['Real estate', 'HVAC', 'Law firms', 'Dentists'], More: ['Med spas', 'Roofing', 'Gyms', 'Garages'], Social: ['Instagram', 'LinkedIn', 'Dribbble', 'Behance'] }}
-        bottom={<p>© 2026 Tenfold Studio. Every demo brand here is fictional.</p>}
+        bottom={<p>© 2026 Krafthouse Studio. Every demo brand here is fictional.</p>}
       />
     </div>
   )
@@ -53,7 +53,7 @@ function readableOn(hex: string) {
 }
 
 function Logo() {
-  return <span className="font-display text-[22px] font-semibold tracking-[-0.04em]">tenfold<span className="text-[#9bbf2b]">.</span></span>
+  return <span className="font-display text-[22px] font-semibold tracking-[-0.04em]">krafthouse<span className="text-[#9bbf2b]">.</span></span>
 }
 
 function Intro() {
@@ -62,7 +62,7 @@ function Intro() {
   return (
     <motion.div initial={{ clipPath: 'inset(0 0 0% 0)' }} animate={{ clipPath: 'inset(0 0 100% 0)' }} transition={{ delay: 1.15, duration: 0.85, ease: [0.76, 0, 0.24, 1] }}
       className="pointer-events-none fixed inset-0 z-[120] flex flex-col justify-between bg-[#0d0d0d] p-6 text-white sm:p-10">
-      <p className="text-sm tracking-[0.3em]">TENFOLD STUDIO</p>
+      <p className="text-sm tracking-[0.3em]">KRAFTHOUSE STUDIO</p>
       <div className="flex items-end justify-between">
         <p className="max-w-[240px] text-sm text-white/50">Ten niches. Ten design systems. One studio.</p>
         <p className="font-display text-[26vw] font-medium leading-[0.8] tracking-[-0.06em] tabular-nums sm:text-[16vw]">{String(n).padStart(2, '0')}</p>
@@ -105,7 +105,7 @@ function Hero({ D }: { D: number }) {
       <div className="container-x relative grid items-center gap-10 pb-16 pt-8 lg:grid-cols-[1.25fr_1fr] lg:pb-24 lg:pt-14">
         <div>
           <motion.div initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: D, duration: 0.6 }}>
-            <Pill className="bg-canvas"><span className="h-1.5 w-1.5 rounded-full bg-[#9bbf2b]" /> Welcome to Tenfold</Pill>
+            <Pill className="bg-canvas"><span className="h-1.5 w-1.5 rounded-full bg-[#9bbf2b]" /> Welcome to Krafthouse</Pill>
           </motion.div>
           <h1 className="relative mt-6 font-display text-[42px] font-semibold uppercase leading-[1.02] tracking-[-0.035em] sm:text-6xl xl:text-[76px]">
             <SplitWords inView={false} delay={D + 0.1} parts={['We build websites\nthat book local\nbusinesses ', <Sparkle className="inline-block h-[0.75em] w-[0.75em] -translate-y-[0.08em] align-middle" />]} />
@@ -122,7 +122,7 @@ function Hero({ D }: { D: number }) {
 
         <motion.div style={{ rotate: rot, y }} initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} transition={{ delay: D + 0.2, duration: 1, ease }} className="relative mx-auto w-full max-w-[460px]">
           <div className="group relative aspect-[4/5] overflow-hidden rounded-[36px] bg-mist">
-            <img src={img('1544005313-94ddf0286df2', 900)} alt="Tenfold designer" className="h-full w-full object-cover grayscale transition-all duration-1000 ease-out-expo group-hover:scale-105 group-hover:grayscale-0" />
+            <img src={img('1544005313-94ddf0286df2', 900)} alt="Krafthouse designer" className="h-full w-full object-cover grayscale transition-all duration-1000 ease-out-expo group-hover:scale-105 group-hover:grayscale-0" />
             <span className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
             <button onClick={() => scrollToId('work')} className="absolute bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-ink px-5 py-3 text-[13px] font-medium text-canvas transition-transform duration-300 hover:scale-105">
               Websites for 10 niches <ArrowUpRight className="h-4 w-4" />
@@ -177,7 +177,7 @@ function About() {
         <div className="flex flex-col justify-between gap-8">
           <div>
             <Reveal><Pill className="bg-canvas">About us</Pill></Reveal>
-            <Title className="mt-5" title={['Meet Tenfold: your\nwebsite partners']} />
+            <Title className="mt-5" title={['Meet Krafthouse: your\nwebsite partners']} />
             <Reveal delay={0.15}>
               <p className="mt-5 max-w-lg text-[15px] leading-relaxed text-muted">
                 We’re not a template shop. Every niche gets its own design system, built from how its customers actually decide — a homeowner with a leaking roof scans differently from a couple choosing a med spa.
@@ -198,7 +198,7 @@ function About() {
 
         <Reveal delay={0.1} className="grid gap-4">
           <div className="group relative h-64 overflow-hidden rounded-[30px]">
-            <img src={img('1522071820081-009f0129c71c', 1000)} alt="Tenfold team at work" className="h-full w-full object-cover grayscale transition-all duration-1000 group-hover:scale-105 group-hover:grayscale-0" />
+            <img src={img('1522071820081-009f0129c71c', 1000)} alt="Krafthouse team at work" className="h-full w-full object-cover grayscale transition-all duration-1000 group-hover:scale-105 group-hover:grayscale-0" />
           </div>
           <div ref={box} className="relative h-80 overflow-hidden sm:h-72 rounded-[30px] bg-[#0d0d0d] p-7 text-white">
             <Waves />

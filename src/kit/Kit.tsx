@@ -60,9 +60,9 @@ function DemoBar({ slug }: { slug: string }) {
       className="fixed inset-x-0 bottom-4 z-[90] flex justify-center px-3 font-['Plus_Jakarta_Sans']"
     >
       <div className="relative flex items-center gap-1.5 rounded-full border border-white/10 bg-[#111]/90 p-1.5 text-white shadow-[0_20px_50px_-12px_rgba(0,0,0,0.6)] backdrop-blur-xl">
-        <button onClick={() => go('')} className="group flex h-10 items-center gap-2 rounded-full px-3 text-[13px] font-medium transition-colors hover:bg-white/10" aria-label="Back to Tenfold">
-          <span className="grid h-7 w-7 place-items-center rounded-full bg-[#d6f36b] text-[11px] font-bold text-[#111]">10</span>
-          <span className="hidden sm:inline">Tenfold</span>
+        <button onClick={() => go('')} className="group flex h-10 items-center gap-2 rounded-full px-3 text-[13px] font-medium transition-colors hover:bg-white/10" aria-label="Back to Krafthouse">
+          <span className="grid h-7 w-7 place-items-center rounded-full bg-[#d6f36b] text-[12px] font-bold text-[#111]">K</span>
+          <span className="hidden sm:inline">Krafthouse</span>
         </button>
         <span className="h-6 w-px bg-white/15" />
         <button onClick={() => go(`work/${prev.slug}`)} aria-label={`Previous: ${prev.niche}`} className="grid h-10 w-10 place-items-center rounded-full transition-colors hover:bg-white/10"><ArrowLeft className="h-4 w-4" /></button>
@@ -257,7 +257,7 @@ export function Footer({ logo, blurb, cols, bottom, className }: { logo: ReactNo
           </div>
         </div>
         <div className="flex flex-col items-center justify-between gap-3 pt-6 text-xs opacity-60 sm:flex-row">
-          {bottom ?? <p>© 2026 · Demo website by Tenfold Studio</p>}
+          {bottom ?? <p>© 2026 · Demo website by Krafthouse Studio</p>}
           <p>Privacy · Terms · Accessibility</p>
         </div>
       </div>

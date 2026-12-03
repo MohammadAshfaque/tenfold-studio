@@ -1,6 +1,6 @@
-# tenfold-studio
+# Krafthouse Studio
 
-Tenfold Studio is a showcase site for a web agency that builds websites for local businesses. It has an agency home page plus ten interactive demo websites, one per niche, each with its own palette, typography and signature interaction.
+Krafthouse Studio is a showcase site for a web agency that builds websites for local businesses. It has an agency home page plus ten interactive demo websites, one per niche, each with its own palette, typography and signature interaction.
 
 | Niche | Demo brand | Signature interaction |
 |---|---|---|
@@ -43,7 +43,7 @@ The static site is written to `dist/`.
 
 ## Where things live
 
-- `src/agency/`: the Tenfold agency page
+- `src/agency/`: the Krafthouse agency page
 - `src/niches/`: one file (or folder) per niche demo, plus `registry.ts` listing them
 - `src/kit/`: shared demo pieces (shell, nav, FAQ, footer)
 - `src/components/`: shared UI and animation helpers
