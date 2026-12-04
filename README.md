@@ -1,6 +1,6 @@
 # Krafthouse Studio
 
-Krafthouse Studio is a showcase site for a web agency that builds websites for local businesses. It has an agency home page plus ten interactive demo websites, one per niche, each with its own palette, typography and signature interaction.
+Krafthouse Studio is a showcase site for a web agency that builds websites for local businesses. It has an agency home page plus eleven interactive demo websites, one per niche, each with its own palette, typography and signature interaction.
 
 | Niche | Demo brand | Signature interaction |
 |---|---|---|
@@ -14,6 +14,7 @@ Krafthouse Studio is a showcase site for a web agency that builds websites for l
 | Pest control | Greenline Pest | Pest identifier, inspection form |
 | Garage & auto | Torque & Co. | Live workshop board, quote builder |
 | Gyms | Ironhaus | Class timetable, membership plan toggle |
+| Cafés & bakeries | Ember & Oat | Order card with cart drawer, menu tabs, table booking |
 
 All brands, reviews and prices are fictional, and every form is demo-only: nothing is sent anywhere.
 

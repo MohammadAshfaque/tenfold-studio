@@ -18,6 +18,7 @@ const DEMOS: Record<string, React.LazyExoticComponent<ComponentType>> = {
   'pest-control': lazy(() => import('./niches/Pest')),
   garage: lazy(() => import('./niches/Garage')),
   gym: lazy(() => import('./niches/Gym')),
+  cafe: lazy(() => import('./niches/Cafe')),
 }
 
 function useSmoothScroll() {

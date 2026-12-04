@@ -58,13 +58,13 @@ function Logo() {
 
 function Intro() {
   const [n, setN] = useState(0)
-  useEffect(() => { const c = animate(0, 10, { duration: 1, ease: [0.65, 0, 0.35, 1], onUpdate: (v) => setN(Math.round(v)) }); return () => c.stop() }, [])
+  useEffect(() => { const c = animate(0, 11, { duration: 1, ease: [0.65, 0, 0.35, 1], onUpdate: (v) => setN(Math.round(v)) }); return () => c.stop() }, [])
   return (
     <motion.div initial={{ clipPath: 'inset(0 0 0% 0)' }} animate={{ clipPath: 'inset(0 0 100% 0)' }} transition={{ delay: 1.15, duration: 0.85, ease: [0.76, 0, 0.24, 1] }}
       className="pointer-events-none fixed inset-0 z-[120] flex flex-col justify-between bg-[#0d0d0d] p-6 text-white sm:p-10">
       <p className="text-sm tracking-[0.3em]">KRAFTHOUSE STUDIO</p>
       <div className="flex items-end justify-between">
-        <p className="max-w-[240px] text-sm text-white/50">Ten niches. Ten design systems. One studio.</p>
+        <p className="max-w-[240px] text-sm text-white/50">Eleven niches. Eleven design systems. One studio.</p>
         <p className="font-display text-[26vw] font-medium leading-[0.8] tracking-[-0.06em] tabular-nums sm:text-[16vw]">{String(n).padStart(2, '0')}</p>
       </div>
     </motion.div>
@@ -111,10 +111,10 @@ function Hero({ D }: { D: number }) {
             <SplitWords inView={false} delay={D + 0.1} parts={['We build websites\nthat book local\nbusinesses ', <Sparkle className="inline-block h-[0.75em] w-[0.75em] -translate-y-[0.08em] align-middle" />]} />
           </h1>
           <motion.p initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: D + 0.5, duration: 0.7, ease }} className="mt-6 max-w-[460px] text-[15px] leading-relaxed text-muted">
-            Ten niches, ten design systems. From roofers to dentists, we design sites that look premium, load fast and turn visitors into booked calls.
+            Eleven niches, eleven design systems. From roofers to cafés, we design sites that look premium, load fast and turn visitors into booked calls.
           </motion.p>
           <motion.div initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: D + 0.65, duration: 0.7, ease }} className="mt-8 flex flex-wrap items-center gap-3">
-            <Button arrow onClick={() => scrollToId('work')}>Explore 10 demos</Button>
+            <Button arrow onClick={() => scrollToId('work')}>Explore 11 demos</Button>
             <Button variant="outline" onClick={() => scrollToId('contact')}>Let’s talk</Button>
             <Squiggle className="-ml-1 h-10 w-14 text-ink" />
           </motion.div>
@@ -125,7 +125,7 @@ function Hero({ D }: { D: number }) {
             <img src={img('1544005313-94ddf0286df2', 900)} alt="Krafthouse designer" className="h-full w-full object-cover grayscale transition-all duration-1000 ease-out-expo group-hover:scale-105 group-hover:grayscale-0" />
             <span className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
             <button onClick={() => scrollToId('work')} className="absolute bottom-5 left-1/2 flex -translate-x-1/2 items-center gap-2 whitespace-nowrap rounded-full bg-ink px-5 py-3 text-[13px] font-medium text-canvas transition-transform duration-300 hover:scale-105">
-              Websites for 10 niches <ArrowUpRight className="h-4 w-4" />
+              Websites for 11 niches <ArrowUpRight className="h-4 w-4" />
             </button>
           </div>
           <motion.div initial={{ opacity: 0, x: -30, rotate: -8 }} animate={{ opacity: 1, x: 0, rotate: -4 }} transition={{ delay: D + 0.7, duration: 0.8, ease }} className="absolute left-3 top-6 rounded-2xl bg-canvas p-3 sm:-left-12 sm:top-8 shadow-[0_20px_50px_-20px_rgba(0,0,0,0.35)] sm:-left-12">
@@ -186,7 +186,7 @@ function About() {
           </div>
           <Reveal delay={0.2}>
             <div className="grid grid-cols-3 gap-3">
-              {[{ n: 250, s: '+', l: 'Sites launched' }, { n: 10, l: 'Niche systems' }, { n: 98, s: '%', l: 'Client retention' }].map((x) => (
+              {[{ n: 250, s: '+', l: 'Sites launched' }, { n: 11, l: 'Niche systems' }, { n: 98, s: '%', l: 'Client retention' }].map((x) => (
                 <div key={x.l} className="rounded-3xl bg-canvas p-5">
                   <p className="font-display text-3xl font-semibold tracking-tight"><CountUp to={x.n} suffix={x.s ?? ''} /></p>
                   <p className="mt-1 text-xs text-muted">{x.l}</p>
@@ -238,6 +238,7 @@ const GROUPS = {
   'Home services': (n: Niche) => ['hvac', 'roofing', 'pest-control', 'garage', 'real-estate'].includes(n.slug),
   Professional: (n: Niche) => ['law', 'accounting', 'real-estate'].includes(n.slug),
   'Health & fitness': (n: Niche) => ['med-spa', 'dental', 'gym'].includes(n.slug),
+  'Food & drink': (n: Niche) => ['cafe'].includes(n.slug),
 } as const
 type Group = keyof typeof GROUPS
 
@@ -248,7 +249,7 @@ function Work() {
     <section id="work" className="container-x py-16 sm:py-24 lg:py-32">
       <Title
         eyebrow={<Pill>Our work</Pill>}
-        title={['Ten niches.\nTen design systems.']}
+        title={['Eleven niches.\nEleven design systems.']}
         sub="Open any demo: each is a full, interactive website with its own palette, type and signature interaction."
         action={
           <div className="no-scrollbar flex max-w-full gap-1 overflow-x-auto rounded-full bg-mist p-1">

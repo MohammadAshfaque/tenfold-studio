@@ -92,6 +92,12 @@
   --font-display: "Anton", sans-serif; --font-sans: "Archivo", sans-serif;
 }
 
+.t-cafe {
+  --color-canvas: #f6ecdd; --color-ink: #2b140c; --color-ink-soft: #4a2a1c; --color-muted: #75543f;
+  --color-line: #e2cfb5; --color-mist: #efe0c9; --color-sand: #e9d4b6; --color-pri: #3a1a0f; --color-on-pri: #f6ecdd; --color-accent: #e58a3c;
+  --font-display: "Big Shoulders Display", sans-serif; --font-sans: "Manrope", sans-serif;
+}
+
 @layer base {
   html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; text-rendering: optimizeLegibility; }
   html.lenis, html.lenis body { height: auto; }
@@ -133,3 +139,7 @@
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* Handwritten accent word used by the café demo. */
+.font-script { font-family: "Yesteryear", cursive; font-weight: 400; text-transform: none; letter-spacing: 0; }
+.text-ember { color: #a8481a; }

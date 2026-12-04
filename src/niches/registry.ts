@@ -23,6 +23,7 @@ export const NICHES: Niche[] = [
   { slug: 'pest-control', niche: 'Pest Control', brand: 'Greenline Pest', pitch: 'A pest identifier, eco guarantees and a free-inspection funnel.', theme: 't-pest', swatch: ['#1e5631', '#ffffff', '#8cc63f'], font: 'Archivo', cover: '1585320806297-9794b3e4eeae', features: ['Pest identifier', 'Guarantee strip', 'Inspection form'] },
   { slug: 'garage', niche: 'Garage & Auto', brand: 'Torque & Co.', pitch: 'Bold workshop look, live service quote and a 60-second booking form.', theme: 't-garage', swatch: ['#0c0c0d', '#f4f4f5', '#e3261c'], font: 'Oswald', cover: '1625047509168-a7026f36de04', features: ['Quote builder', 'Service grid', 'Booking'] },
   { slug: 'gym', niche: 'Gyms', brand: 'Ironhaus', pitch: 'Loud type, a weekly class timetable and monthly/annual membership plans.', theme: 't-gym', swatch: ['#0a0a0a', '#f5f5f0', '#d4ff3a'], font: 'Anton', cover: '1534438327276-14e5300c3a48', features: ['Class timetable', 'Plan toggle', 'Trainer cards'] },
+  { slug: 'cafe', niche: 'Cafés & Bakeries', brand: 'Ember & Oat', pitch: 'Warm editorial type, a live order card with cart, menu tabs and table booking.', theme: 't-cafe', swatch: ['#3a1a0f', '#f6ecdd', '#e58a3c'], font: 'Big Shoulders', cover: '1567620905732-2d1ec7ab7445', features: ['Order & cart', 'Menu tabs', 'Table booking'] },
 ]
 
 export const nicheBySlug = (slug: string) => NICHES.find((n) => n.slug === slug)
