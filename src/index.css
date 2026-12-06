@@ -39,7 +39,15 @@
 }
 
 /* ── Brand themes ─────────────────────────────────────────────── */
-.t-krafthouse { --color-accent: #d6f36b; }
+.t-krafthouse {
+  --color-canvas: #f1f0eb; --color-ink: #121211; --color-ink-soft: #2a2a27; --color-muted: #5c5b55;
+  --color-line: #dcdad2; --color-mist: #e7e6df; --color-sand: #dad8ce; --color-pri: #121211; --color-on-pri: #ffffff; --color-accent: #d6f36b;
+  --font-display: "Bricolage Grotesque", "Inter Tight", sans-serif; --font-sans: "Inter Tight", "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+/* Dotted paper used across the agency page. */
+.dots { background-image: radial-gradient(rgba(18, 18, 17, 0.14) 1px, transparent 1.3px); background-size: 20px 20px; }
+.dots-light { background-image: radial-gradient(rgba(255, 255, 255, 0.09) 1px, transparent 1.3px); background-size: 20px 20px; }
 
 .t-vesta {
   --color-canvas: #fbf9f5; --color-ink: #17211b; --color-ink-soft: #27342c; --color-muted: #6b6f68;
@@ -143,3 +151,4 @@
 /* Handwritten accent word used by the café demo. */
 .font-script { font-family: "Yesteryear", cursive; font-weight: 400; text-transform: none; letter-spacing: 0; }
 .text-ember { color: #a8481a; }
+@keyframes dashflow { to { stroke-dashoffset: -40; } }
